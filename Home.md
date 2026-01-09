@@ -12,6 +12,7 @@
 
 - デフォルトブランチを demo に変更
 - 本リポジトリを Template Repository に設定
+- wiki を有効化
 - .github フォルダの一部の機能・フォルダを変更
   - .github/ISSUE_TEMPLATE を .github/originail.ISSUE_TEMPLATE に名称変更し、ISSUE_TEMPLATE の機能を無効化
   - .github/workflows を .github/original.workflows に名称変更し、GitHub Actionの全ワークフローを無効化
