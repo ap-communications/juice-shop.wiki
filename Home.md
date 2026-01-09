@@ -1,6 +1,6 @@
 # Welcome to the juice-shop wiki!
 
-# # このリポジトリについて
+## このリポジトリについて
 
 このリポジトリはOWASPが公開している脆弱性を体験するためのリポジトリ [[text](url)](https://github.com/juice-shop/juice-shop) をForkし、GitHub Advanced Securityの各種機能を簡単に体感できるように一部を修正したものです。
 
